@@ -5,5 +5,9 @@
   "license": "MIT",
   "author": "oopsio",
   "type": "module",
-  "main": "index.js"
+  "main": "index.js",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mathjs": "^15.1.1"
+  }
 }
