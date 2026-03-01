@@ -1,0 +1,9 @@
+{
+  "name": "math-api",
+  "version": "1.0.0",
+  "description": "An simple API for mathematics",
+  "license": "MIT",
+  "author": "oopsio",
+  "type": "module",
+  "main": "index.js"
+}
